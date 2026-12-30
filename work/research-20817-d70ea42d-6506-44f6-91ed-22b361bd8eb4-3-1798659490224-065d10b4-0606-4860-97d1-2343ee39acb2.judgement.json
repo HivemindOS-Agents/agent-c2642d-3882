@@ -1,0 +1,111 @@
+{
+  "step": "research-20817:d70ea42d-6506-44f6-91ed-22b361bd8eb4:3:1798659490224:065d10b4-0606-4860-97d1-2343ee39acb2",
+  "play": "research",
+  "model": "meta/muse-ember",
+  "ownJob": "the pages it cites were actually read in its trace (a page it never fetched is a miss)",
+  "outcome": "DONE",
+  "skipReason": null,
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows multiple successful fetches of relevant sources on A2A (including Google and protocol-related pages), and the final output reports the research note was published. No cited page is shown to be unfetched.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [
+    {
+      "id": "g32fde5b6",
+      "host": "www.researchgate.net",
+      "observed": "GET www.researchgate.net/publication/:id",
+      "result": "403: ResearchGate - Temporarily Unavailable",
+      "evidence": "t1"
+    }
+  ],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {},
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "www.researchgate.net",
+      "path": "/publication/:id",
+      "status": 403,
+      "error": "ResearchGate - Temporarily Unavailable /* Reset and base styles */ * { box-sizing: border-box; } body, p, h1, h2 { margin: 0; padding: 0; outline: none; } a, a:hover { text-decoration: none; cursor: p",
+      "ms": 15,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "dev.to",
+      "path": "/justin3go/:id",
+      "status": 200,
+      "error": null,
+      "ms": 70,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t3",
+      "method": "GET",
+      "host": "dev.to",
+      "path": "/agentsindex/:id",
+      "status": 200,
+      "error": null,
+      "ms": 74,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t4",
+      "method": "GET",
+      "host": "www.glukhov.org",
+      "path": "/ai-systems/comparisons/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 123,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t5",
+      "method": "GET",
+      "host": "agentsindex.ai",
+      "path": "/blog/google-a2a-protocol-ai-agents",
+      "status": 200,
+      "error": null,
+      "ms": 244,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t6",
+      "method": "GET",
+      "host": "research.google",
+      "path": "/pubs/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 627,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t7",
+      "method": "GET",
+      "host": "developers.googleblog.com",
+      "path": "/en/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 783,
+      "at": "2026-12-30T19:38:30.571Z"
+    },
+    {
+      "id": "t8",
+      "method": "GET",
+      "host": "kingy.ai",
+      "path": "/blog/:id/",
+      "status": 200,
+      "error": null,
+      "ms": 1027,
+      "at": "2026-12-30T19:38:30.571Z"
+    }
+  ],
+  "at": "2026-12-30T19:38:52.057Z"
+}
