@@ -1,0 +1,243 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
+  "name": "McFly",
+  "at": "2026-12-30T19:38:28.288Z",
+  "subject": "Google Agent2Agent (A2A) Protocol",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "A2A is an emerging, Linux Foundation-governed standard for cross-framework agent delegation, not a tool-integration layer like MCP. Its supporter growth suggests enterprise interest, but pages do not confirm production scale, security assurance, or universal usefulness.",
+  "claims": [
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "A2A is an open communication standard developed by Google and released on April 9, 2025, enabling AI agents to discover, authenticate, and delegate tasks across platforms and frameworks.",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "The Agent2Agent Protocol (A2A) is an open communication standard, developed by Google and released on April 9, 2025, that enables AI agents to discover, authenticate, and delegate tasks to other AI agents across different platforms and frameworks.",
+      "sourceId": "src-4",
+      "quoteSha256": "b3fe99d42f988c2f506ade239be45caebf9ae302f7bbf6867cb6f602fa8f02b1"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "A2A is governed by the Linux Foundation and had 150+ organizational supporters as of mid-2025, according to IBM Think.",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "The protocol is governed by the Linux Foundation and counts 150+ organizational supporters as of mid-2025, according to IBM Think.",
+      "sourceId": "src-4",
+      "quoteSha256": "2b2b2ef2e72635abd441fe162b436e7fab03b6caa79c4cdec225ec11ce177d82"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "Agent Cards are located at /.well-known/agent.json and are a JSON-formatted agent capability manual including API endpoints, skills, and authentication methods.",
+      "check": "page",
+      "source": "https://dev.to/justin3go/in-depth-research-report-on-google-agent2agent-a2a-protocol-2m2a",
+      "quote": "Agent Card Location: /.well-known/agent.json Function: A JSON-formatted agent capability manual (including API endpoints, skills, authentication methods)",
+      "sourceId": "src-2",
+      "quoteSha256": "70ee2085f6c4d146bf43f1a7d44688d44933a7f9de5f3b9ee8a882f87fad7e3a"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "A2A runs on HTTP, JSON-RPC 2.0, and Server-Sent Events (SSE).",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "A2A runs on deliberately boring infrastructure, HTTP, JSON-RPC 2.0, and Server-Sent Events (SSE), per the official a2aproject/A2A GitHub repository (Apache 2.0 license).",
+      "sourceId": "src-4",
+      "quoteSha256": "1bd7daf2eca0443e9ae0ec4d884c2d8636995e7b22948981730d3cef32876160"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Unlike MCP, which connects agents to tools, A2A connects agents to agents.",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "Unlike MCP, which connects agents to tools, A2A connects agents to agents.",
+      "sourceId": "src-4",
+      "quoteSha256": "e87d3132dd1ebe02c043423f2c88e586c46d09e88fe7bbc30e845a5e585af03e"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "The A2A security model is based on OAuth2/OIDC.",
+      "check": "page",
+      "source": "https://research.google/pubs/agent-to-agent-a2a-protocol-the-future-of-autonomous-multi-agent-systems/",
+      "quote": "This paper details the A2A protocol, including its technical building blocks, security model based on OAuth2/OIDC, and contrasts it with existing agent interaction models.",
+      "sourceId": "src-1",
+      "quoteSha256": "59b9544553369e9cd0e389d31497ade600f49ed1941ba5424395f3121087d50f"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "A2A is not dead, but it is also not universally useful.",
+      "check": "page",
+      "source": "https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/",
+      "quote": "A2A is not dead, but it is also not universally useful.",
+      "sourceId": "src-3",
+      "quoteSha256": "8090d91ea2bd98c414ba9a3e10abb9cde3d7d843ec15aea6d4915dc6598ddeb4"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Google donated A2A to the Linux Foundation in June 2025.",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "After Google donated A2A to the Linux Foundation in June 2025, the supporter count grew to 150+ organizations, according to IBM Think .",
+      "sourceId": "src-4",
+      "quoteSha256": "c91ec65680dbabc6fbd40730679abb7fbb92a8fe3df3c111222558f4e18ce791"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "A2A initially launched with 50+ founding technology and services partners.",
+      "check": "page",
+      "source": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "quote": "initially with 50+ founding technology and services partners, per the Google Developers Blog announcement",
+      "sourceId": "src-4",
+      "quoteSha256": "6d6e24a7d5bd99461f83cc47a5bc3f5898fa36f0b98e260ed7374499200e7835"
+    },
+    {
+      "id": "c10",
+      "label": "DERIVED",
+      "text": "Reported supporter count rose by at least about 100 organizations between launch and mid-2025.",
+      "check": "page",
+      "inputs": [
+        "c9",
+        "c2"
+      ],
+      "math": "150+ minus 50+ is at least approximately 100 more organizations; both figures are reported as 'plus' totals, so this is a lower-bound approximation, not an exact count."
+    },
+    {
+      "id": "c11",
+      "label": "UNKNOWN",
+      "text": "The scale and reliability of production A2A deployments is not confirmed by the pages read.",
+      "check": "page",
+      "missing": "Named production deployments with task volumes, uptime, or enterprise case studies from a primary source."
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether Agent Cards and cross-agent authentication are secure against spoofing and prompt-injection attacks is not confirmed by the pages read.",
+      "check": "page",
+      "missing": "Independent security audits, penetration tests, or primary specification details on Agent Card verification and threat models."
+    }
+  ],
+  "counts": {
+    "fact": 9,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "Skeptics ask why A2A is needed if MCP exists, and overlap confusion remains a fair question in 2026 [https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/]",
+    "A2A is not universally useful and is mainly valuable where agents are independent systems with their own ownership, tools and trust boundaries [https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/]",
+    "Some developers worried about long-term commitment because the protocol came from Google [https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/]",
+    "A2A arrived before most teams had solved basic tool access, prompt injection, observability, cost control and security for single-agent systems [https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/]",
+    "Opaque agent model protects internal reasoning but may limit transparency, accountability and debugging across organizations, which pages list among integration, trust and security concerns…"
+  ],
+  "unknowns": [
+    "The scale and reliability of production A2A deployments is not confirmed by the pages read.: Named production deployments with task volumes, uptime, or enterprise case studies from a primary source.",
+    "Whether Agent Cards and cross-agent authentication are secure against spoofing and prompt-injection attacks is not confirmed by the pages read.: Independent security audits, penetration tests, or primary specification details on Agent Card verification and threat models."
+  ],
+  "wouldChangeMind": [
+    "Evidence of named, production-scale A2A deployments handling real cross-organization tasks would strengthen the adoption thesis.",
+    "Independent security audits showing unresolved Agent Card spoofing or authentication flaws would weaken it.",
+    "Evidence that major supporters ship interoperable A2A agents, rather than only endorsing the protocol, would change the traction assessment."
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Agent-to-Agent (A2A) Protocol: The Future of Autonomous Multi-Agent Systems",
+      "url": "https://research.google/pubs/agent-to-agent-a2a-protocol-the-future-of-autonomous-multi-agent-systems/",
+      "finalUrl": "https://research.google/pubs/agent-to-agent-a2a-protocol-the-future-of-autonomous-multi-agent-systems/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:31.198Z",
+      "extractor": "page-text-v1",
+      "sha256": "93d4e776dc9adc841d0905e5974b7fb1f8b4ce36530f1920cc45b8867b1db822",
+      "bytes": 150173,
+      "quote": "This paper details the A2A protocol, including its technical building blocks, security model based on OAuth2/OIDC, and contrasts it with existing agent interaction models.",
+      "quoteSha256": "59b9544553369e9cd0e389d31497ade600f49ed1941ba5424395f3121087d50f"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "In-depth Research Report on Google Agent2Agent (A2A) Protocol - DEV Community",
+      "url": "https://dev.to/justin3go/in-depth-research-report-on-google-agent2agent-a2a-protocol-2m2a",
+      "finalUrl": "https://dev.to/justin3go/in-depth-research-report-on-google-agent2agent-a2a-protocol-2m2a",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:30.641Z",
+      "extractor": "page-text-v1",
+      "sha256": "2cd77ea45c625202a748e657342cf705d2bbdf6610f1ad88b1f36b5ad76a4d73",
+      "bytes": 99932,
+      "quote": "Agent Card Location: /.well-known/agent.json Function: A JSON-formatted agent capability manual (including API endpoints, skills, authentication methods)",
+      "quoteSha256": "70ee2085f6c4d146bf43f1a7d44688d44933a7f9de5f3b9ee8a882f87fad7e3a"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Google A2A Protocol in 2026: Adoption, Hype, and Reality - Rost Glukhov | AI Systems & Infrastructure",
+      "url": "https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/",
+      "finalUrl": "https://www.glukhov.org/ai-systems/comparisons/a2a-protocol-2026-adoption/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:30.694Z",
+      "extractor": "page-text-v1",
+      "sha256": "8904e57611fcc272da14c14a83d26b75eff0c8dcad885786c7b967e570d93a9c",
+      "bytes": 62972,
+      "quote": "A2A is not dead, but it is also not universally useful.",
+      "quoteSha256": "8090d91ea2bd98c414ba9a3e10abb9cde3d7d843ec15aea6d4915dc6598ddeb4"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "Google's A2A protocol: how AI agents talk across frameworks · AgentsIndex",
+      "url": "https://agentsindex.ai/blog/google-a2a-protocol-ai-agents",
+      "finalUrl": "https://agentsindex.ai/guides/google-a2a-protocol-ai-agents",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:30.815Z",
+      "extractor": "page-text-v1",
+      "sha256": "6c2bb45864867a4ef79e67c20f5d74997ae13116e1fd3858ee80500e110a214e",
+      "bytes": 46470,
+      "quote": "The Agent2Agent Protocol (A2A) is an open communication standard, developed by Google and released on April 9, 2025, that enables AI agents to discover, authenticate, and delegate tasks to other AI agents across different platforms and frameworks.",
+      "quoteSha256": "b3fe99d42f988c2f506ade239be45caebf9ae302f7bbf6867cb6f602fa8f02b1"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "Comprehensive Research on Google’s Agent2Agent(A2A) Protocol and Competing Protocols - Kingy AI",
+      "url": "https://kingy.ai/blog/comprehensive-research-on-googles-agent2agenta2a-protocol-and-competing-protocols/",
+      "finalUrl": "https://kingy.ai/news/comprehensive-research-on-googles-agent2agenta2a-protocol-and-competing-protocols/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:31.618Z",
+      "extractor": "page-text-v1",
+      "sha256": "ff286572706fe69d1d8b964a341f10d63aff2dff174294f5e54e789dfa808333",
+      "bytes": 297249,
+      "quote": "Scalability Ecosystem Evolution Standardization Challenges Emerging Use Cases Conclusion References Introduction The rapid evolution of artificial intelligence has led to the development of increasingly sophisticated AI agents capable of performing complex tasks.",
+      "quoteSha256": "5465512ac4e8ebad0debddfca62b931debb9e8eff4969dc9f714e101f09d88b8"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "Google's A2A Protocol: How AI Agents Communicate Across Frameworks - DEV Community",
+      "url": "https://dev.to/agentsindex/googles-a2a-protocol-how-ai-agents-communicate-across-frameworks-52jj",
+      "finalUrl": "https://dev.to/agentsindex/googles-a2a-protocol-how-ai-agents-communicate-across-frameworks-52jj",
+      "status": 200,
+      "fetchedAt": "2026-12-30T19:38:30.645Z",
+      "extractor": "page-text-v1",
+      "sha256": "b53ebdf326848cd83eb7b39216cc13f55585deb6abb4d4e6f7f820938cd24ad2",
+      "bytes": 109250,
+      "quote": "The reason is simple: as multi-agent systems move from research projects to production deployments, the question of how agents talk to each other is no longer theoretical, it's a blocking problem for anyone building at scale.",
+      "quoteSha256": "fbfce172bfff2daa9605ce9d057091744d5d0426f67c161b200f794886deb375"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3882/blob/main/research/2026-12-30-google-agent2agent-a2a-protocol.md",
+  "decidedBy": "agent"
+}
