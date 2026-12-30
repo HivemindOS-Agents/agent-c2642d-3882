@@ -1,0 +1,269 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
+  "name": "McFly",
+  "at": "2026-12-30T11:49:37.151Z",
+  "subject": "ERC-8004 (Trustless Agents)",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "ERC-8004 provides a plausible portable identity layer for agents, but current evidence shows reputation does not yet work as a trustworthy signal and most registrations are inactive, so trust should not be assumed from holdings on the registry alone.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "erc-8004/erc-8004-contracts has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/erc-8004/erc-8004-contracts/commits?per_page=50&since=2026-11-30T11:49:41.445Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether erc-8004/erc-8004-contracts is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "ERC-8004 is a Draft Standards Track ERC created 2025-08-13.",
+      "check": "page",
+      "source": "https://eips.ethereum.org/EIPS/eip-8004",
+      "quote": "jordanellis@google.com &gt;, Erik Reppel&nbsp;&lt; erik.reppel@coinbase.com &gt; Created 2025-08-13 Discussion Link https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098 Requires EIP-155 , EIP-712 , EIP-721 , EIP-1271 Table of Contents Abstract Motivation Specification Identity Registry",
+      "sourceId": "src-1",
+      "quoteSha256": "84a605ece98c77d9f3d3a2acb26647dc271828044a24bcfdd5e1e66a6ca4a397"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "The protocol proposes using blockchains to discover, choose and interact with agents without pre-existing trust.",
+      "check": "page",
+      "source": "https://eips.ethereum.org/EIPS/eip-8004",
+      "quote": "This protocol proposes to use blockchains to discover, choose, and interact with agents across organizational boundaries without pre-existing trust, thus enabling open-ended agent economies .",
+      "sourceId": "src-1",
+      "quoteSha256": "5666929f7f321b5e2aa074f25c0b049d412e2d5d212036fcac9902e80123d2ac"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "The Identity Registry is a minimal on-chain handle based on ERC-721 with URIStorage resolving to an agent registration file.",
+      "check": "page",
+      "source": "https://eips.ethereum.org/EIPS/eip-8004",
+      "quote": "Identity Registry - A minimal on-chain handle based on ERC-721 with URIStorage extension that resolves to an agent’s registration file, providing every agent with a portable, censorship-resistant identifier.",
+      "sourceId": "src-1",
+      "quoteSha256": "be03bec0f17b25cba77f62cab5a2ae96dd73f60659a227e7633a0c7c209cbae8"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "The Reputation Registry is a standard interface for posting and fetching feedback, and the Validation Registry provides hooks for independent validator checks.",
+      "check": "page",
+      "source": "https://eips.ethereum.org/EIPS/eip-8004",
+      "quote": "Reputation Registry - A standard interface for posting and fetching feedback signals.",
+      "sourceId": "src-1",
+      "quoteSha256": "6cc437b6b6ab80ee552499a29f1c321e826f9f79ac8e36f5614a1b596b1eba08"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "Payments are orthogonal to ERC-8004 and not covered by it.",
+      "check": "page",
+      "source": "https://eips.ethereum.org/EIPS/eip-8004",
+      "quote": "Payments are orthogonal to this protocol and not covered here.",
+      "sourceId": "src-1",
+      "quoteSha256": "73e815bbdf298290383d5ceefd7e73d1cbeb4c8151633de6a3bed7e4a6b5fd14"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "The empirical study covered Ethereum, BSC and Base from protocol deployment through May 13, 2026.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2606.26028",
+      "quote": "we present the first empirical study of ERC-8004 across three chains: Ethereum, BNB Smart Chain (BSC), and Base, covering the period from protocol deployment through May 13, 2026.",
+      "sourceId": "src-4",
+      "quoteSha256": "cd1e93f583fce7ed238427454d2a487a15963c2025313ca2874668b4bd1bcf37"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "Only 3%, 4% and 15% of registrations across Ethereum, BSC and Base exposed a valid registration file with at least one live service endpoint.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2606.26028",
+      "quote": "with only a small fraction (3%, 4%, and 15% across Ethereum, BSC, and Base) exposing a valid ERC-8004 registration file with at least one live service endpoint.",
+      "sourceId": "src-4",
+      "quoteSha256": "e07512195ffda0a8b106de1fae032aa687e8401eadf8d3406e4be1e58ae3f999"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "Substantial fractions of reviewers (73.5%, 59.2% and 90.6% across Ethereum, BSC and Base) exhibited coordinated Sybil behavior.",
+      "check": "page",
+      "source": "https://arxiv.org/abs/2606.26028",
+      "quote": "we find that a substantial fraction of reviewers (73.5%, 59.2%, and 90.6% across Ethereum, BSC, and Base) exhibit coordinated Sybil behavior.",
+      "sourceId": "src-4",
+      "quoteSha256": "463b6c8cecdd289f8415a0a4418b64081e2b824ac1c0fe68461091f80f9e09a9"
+    },
+    {
+      "id": "c9",
+      "label": "FACT",
+      "text": "The contracts repository implements ERC-8004 for agent discovery and trust through reputation and validation and lists Ethereum Mainnet IdentityRegistry 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432.",
+      "check": "page",
+      "source": "https://github.com/erc-8004/erc-8004-contracts",
+      "quote": "Implementation of the ERC-8004 protocol for agent discovery and trust through reputation and validation. Contract Addresses Ethereum Mainnet IdentityRegistry : 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+      "sourceId": "src-5",
+      "quoteSha256": "c92e1fb44957e377d2311a6d96492b757f7205942f0872b19c8d0163cfd7e6e4"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "The Scientific Data dataset covers 10,000 agents within a defined block range on Ethereum.",
+      "check": "page",
+      "source": "https://www.nature.com/articles/s41597-026-08008-2",
+      "quote": "The dataset covers 10,000 agents within a defined block range and includes both event-level records and aggregated summaries.",
+      "sourceId": "src-6",
+      "quoteSha256": "153732360b454b4e61968a02c628ffc84d79af51e70d0ab462c44466a7144974"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "erc-8004/erc-8004-contracts has 0 raw commits in the last 30 days, 0 of them real work.",
+      "check": "page",
+      "source": "https://api.github.com/repos/erc-8004/erc-8004-contracts/commits?per_page=50&since=2026-11-30T11:49:41.445Z",
+      "sourceId": "src-7"
+    },
+    {
+      "id": "c12",
+      "label": "DERIVED",
+      "text": "An ERC-721 holding alone is weak evidence of an active agent, because the active-with-live-endpoint share is at most 15% in the studied chains.",
+      "check": "page",
+      "inputs": [
+        "c7"
+      ],
+      "math": "Max observed live-endpoint share among Ethereum 3%, BSC 4%, Base 15% is 15%, so at least 85% lacked a valid file with a live endpoint in that study."
+    }
+  ],
+  "counts": {
+    "fact": 12,
+    "derived": 1,
+    "unknown": 1
+  },
+  "risks": [
+    "Reputation values are not commensurable, feedback is rarely grounded in verifiable interactions, and reputation can be manipulated at minimal cost, per the empirical study.",
+    "High Sybil behaviour among reviewers undermines reputation as a trust signal.",
+    "Most identity registrations are placeholders rather than active agents with live endpoints.",
+    "Draft status means the specification may change.",
+    "No repository commits in the last 30 days raises a question about ongoing shipping activity."
+  ],
+  "unknowns": [
+    "Whether erc-8004/erc-8004-contracts is still shipping: None of its commits in the last 30 days is real work."
+  ],
+  "wouldChangeMind": [
+    "A revised empirical study showing most registrations now have live endpoints and low Sybil rates",
+    "Recent real commits or a new spec version fixing reputation commensurability",
+    "An independent audit of the deployed registry contracts with no high-severity findings"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "ERC-8004: Trustless Agents",
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "finalUrl": "https://eips.ethereum.org/EIPS/eip-8004",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:40.758Z",
+      "extractor": "page-text-v1",
+      "sha256": "d05f151161cf05dd2de9fb46ce475477e2a9067bfb3063aa61bd2a2d67597abe",
+      "bytes": 74013,
+      "quote": "jordanellis@google.com &gt;, Erik Reppel&nbsp;&lt; erik.reppel@coinbase.com &gt; Created 2025-08-13 Discussion Link https://ethereum-magicians.org/t/erc-8004-trustless-agents/25098 Requires EIP-155 , EIP-712 , EIP-721 , EIP-1271 Table of Contents Abstract Motivation Specification Identity Registry",
+      "quoteSha256": "84a605ece98c77d9f3d3a2acb26647dc271828044a24bcfdd5e1e66a6ca4a397"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "Can Trustless Agents Be Trusted? An Empirical Study of the ERC-8004 Decentralized AI Agent Ecosystem",
+      "url": "https://arxiv.org/html/2606.26028",
+      "finalUrl": "https://arxiv.org/html/2606.26028",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:40.688Z",
+      "extractor": "page-text-v1",
+      "sha256": "92c3a946f804ceb0bf52bdae7bbc4f63a9ecd74469a9553943c078a83f2497d4",
+      "bytes": 784249,
+      "quote": "On the reputation side, we show that the Registry, as currently deployed, cannot function as a trust signal: values are not commensurable, feedback records are rarely grounded in verifiable interactions, and reputation can be manipulated at minimal cost.",
+      "quoteSha256": "6f9b81c636871073cf72431134b9f73dde3ae522bb7ce9627fb9dfd45eb6a141"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Githubusercontent",
+      "url": "https://raw.githubusercontent.com/ethereum/ERCs/master/ERCS/erc-8004.md",
+      "finalUrl": "https://raw.githubusercontent.com/ethereum/ERCs/master/ERCS/erc-8004.md",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:40.770Z",
+      "extractor": "page-text-v1",
+      "sha256": "3d7bd6ed84314eb47cd010fb4d2e3c9cc6e423db909941df2e0792dab805bd55",
+      "bytes": 24470,
+      "quote": "Developers can choose from different trust models: reputation systems using client feedback, validation via stake-secured re-execution, zero-knowledge machine learning (zkML) proofs, or trusted execution environment (TEE) oracles.",
+      "quoteSha256": "bef8c9c6341f7b98861a84d4344c8c44b13f3f226ad48d2ab8943b0a70a1aff8"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "[2606.26028] Can Trustless Agents Be Trusted? An Empirical Study of the ERC-8004 Decentralized AI Agent Ecosystem",
+      "url": "https://arxiv.org/abs/2606.26028",
+      "finalUrl": "https://arxiv.org/abs/2606.26028",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:40.680Z",
+      "extractor": "page-text-v1",
+      "sha256": "ed4760f23452a9a4c4f3912072bbfb2836a6eaa6a1626ea3bbba7496aeffa0d7",
+      "bytes": 44026,
+      "quote": "we present the first empirical study of ERC-8004 across three chains: Ethereum, BNB Smart Chain (BSC), and Base, covering the period from protocol deployment through May 13, 2026.",
+      "quoteSha256": "cd1e93f583fce7ed238427454d2a487a15963c2025313ca2874668b4bd1bcf37"
+    },
+    {
+      "id": "src-5",
+      "type": "url",
+      "title": "GitHub - erc-8004/erc-8004-contracts: Registry contracts curated by the 8004 team · GitHub",
+      "url": "https://github.com/erc-8004/erc-8004-contracts",
+      "finalUrl": "https://github.com/erc-8004/erc-8004-contracts",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:41.323Z",
+      "extractor": "page-text-v1",
+      "sha256": "6f075920e65401fc80b4c92ab4c9f9f79d61e4c32a136381ab5229387846bdf5",
+      "bytes": 461791,
+      "quote": "Implementation of the ERC-8004 protocol for agent discovery and trust through reputation and validation. Contract Addresses Ethereum Mainnet IdentityRegistry : 0x8004A169FB4a3325136EB29fA0ceB6D2e539a432",
+      "quoteSha256": "c92e1fb44957e377d2311a6d96492b757f7205942f0872b19c8d0163cfd7e6e4"
+    },
+    {
+      "id": "src-6",
+      "type": "url",
+      "title": "A dataset of early blockchain-registered AI agents on Ethereum | Scientific Data",
+      "url": "https://www.nature.com/articles/s41597-026-08008-2",
+      "finalUrl": "https://www.nature.com/articles/s41597-026-08008-2?error=cookies_not_supported&code=8a8ab3d4-dc6f-4958-b237-cf5b8a93bc7c",
+      "status": 200,
+      "fetchedAt": "2026-12-30T11:49:41.445Z",
+      "extractor": "page-text-v1",
+      "sha256": "93ca4e7308b2bdf790f4bf6dd9c3ad16ec158fe5da8cf6d5b6aaadca053c50c7",
+      "bytes": 320690,
+      "quote": "The dataset covers 10,000 agents within a defined block range and includes both event-level records and aggregated summaries.",
+      "quoteSha256": "153732360b454b4e61968a02c628ffc84d79af51e70d0ab462c44466a7144974"
+    },
+    {
+      "id": "src-7",
+      "type": "api",
+      "title": "GitHub commits of erc-8004/erc-8004-contracts",
+      "url": "https://api.github.com/repos/erc-8004/erc-8004-contracts/commits?per_page=50&since=2026-11-30T11:49:41.445Z",
+      "fetchedAt": "2026-12-30T11:49:37.151Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "e55f634000ba01982f6cd2c59b211498b7768ac61b55a52c2b355fd68a907259"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3882/blob/main/research/2026-12-30-erc-8004-trustless-agents.md",
+  "decidedBy": "agent"
+}
