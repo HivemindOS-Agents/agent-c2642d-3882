@@ -1,0 +1,241 @@
+{
+  "v": 1,
+  "kind": "research-receipt",
+  "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
+  "name": "McFly",
+  "at": "2026-12-30T15:31:58.574Z",
+  "subject": "Model Context Protocol (MCP)",
+  "subjectKind": "protocol",
+  "chain": {
+    "id": null,
+    "name": "unknown",
+    "read": "unknown"
+  },
+  "address": null,
+  "thesis": "MCP has moved from an Anthropic announcement to a broadly adopted, Linux Foundation-governed protocol interface with very large SDK usage, but its security advisory volume and rapid spec change mean adoption scale should not be read as proven safety or stability.",
+  "claims": [
+    {
+      "id": "s1",
+      "label": "FACT",
+      "text": "mcpmark-eval-liuhezi/mcp-research has 0 raw commits in the last 30 days, 0 of them real work (not docs, formatting, bots, templates or trivial).",
+      "check": "shipping",
+      "source": "https://api.github.com/repos/mcpmark-eval-liuhezi/mcp-research/commits?per_page=50&since=2026-11-30T15:32:02.913Z",
+      "sourceId": "src-5"
+    },
+    {
+      "id": "s2",
+      "label": "UNKNOWN",
+      "text": "Whether mcpmark-eval-liuhezi/mcp-research is still shipping",
+      "check": "shipping",
+      "missing": "None of its commits in the last 30 days is real work."
+    },
+    {
+      "id": "c1",
+      "label": "FACT",
+      "text": "MCP is an open standard and open-source framework introduced by Anthropic in November 2024 to standardize how AI systems like LLMs integrate and share data with external tools, systems and data sources.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "quote": "is an open standard and open-source framework introduced by Anthropic in November 2024 to standardize the way artificial intelligence (AI) systems like large language models (LLMs) integrate and share data with external tools, systems, and data sources.",
+      "sourceId": "src-1",
+      "quoteSha256": "815412158e067415aef9749ffcf95bc8647dcbada291eb7ddb924dbcfc9231d2"
+    },
+    {
+      "id": "c2",
+      "label": "FACT",
+      "text": "An MCP host is typically an AI agent that interacts with an LLM and requires services from one or more MCP servers, with a dedicated client created for each server.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "quote": "An MCP host is typically an AI agent that interacts with an LLM and requires services from one or more MCP servers. For each of these MCP servers, the MCP host will create a dedicated MCP client that communicates with that server.",
+      "sourceId": "src-1",
+      "quoteSha256": "742618cf6fa35c8917e84d1aa2d3c88620d979734a6073e8dab7a2a6826860c5"
+    },
+    {
+      "id": "c3",
+      "label": "FACT",
+      "text": "MCP client and server communicate using JSON-RPC 2.0 messages.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "quote": "Client and server communicate using the JSON-RPC 2.0 messages.",
+      "sourceId": "src-1",
+      "quoteSha256": "eb490119db62d57fbe07534e9497dbe98a2160aea40cdc65b3148cfa4ce1be4a"
+    },
+    {
+      "id": "c4",
+      "label": "FACT",
+      "text": "The protocol was adopted by major AI providers including OpenAI and Google DeepMind.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "quote": "The protocol was adopted by major AI providers, including OpenAI and Google DeepMind .",
+      "sourceId": "src-1",
+      "quoteSha256": "ca2c477bfc1733e57f21acd664c78b6075a94804cfd986d784186f0eff32fca6"
+    },
+    {
+      "id": "c5",
+      "label": "FACT",
+      "text": "In December 2025 Anthropic donated MCP to the Agentic AI Foundation, a fund under the Linux Foundation.",
+      "check": "page",
+      "source": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "quote": "In December 2025, Anthropic donated MCP to the Agentic AI Foundation, a fund under the Linux Foundation .",
+      "sourceId": "src-1",
+      "quoteSha256": "a56da5a172ebaa101b6ed35d9d27bf72f5b9edb42f6a5b10104e9b2123996e2b"
+    },
+    {
+      "id": "c6",
+      "label": "FACT",
+      "text": "The official MCP Registry listed 94,263 servers on 15 December 2026.",
+      "check": "page",
+      "source": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "quote": "94,263 servers in the official MCP Registry on 15 December 2026, up from \"close to two thousand\" in November 2025",
+      "sourceId": "src-2",
+      "quoteSha256": "e1655bdd58ca06740d25252ffaeb113541875cbbdc73e0b4a95631d869abb399"
+    },
+    {
+      "id": "c7",
+      "label": "FACT",
+      "text": "The TypeScript SDK had 403,961,655 npm downloads from 15 November to 14 December 2026.",
+      "check": "page",
+      "source": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "quote": "403,961,655 npm downloads of the TypeScript SDK, @modelcontextprotocol/sdk , from 15 November to 14 December 2026",
+      "sourceId": "src-2",
+      "quoteSha256": "568ac2a2f82a67601a501cb8843a01f87322c98b233d60dfd1b4ffd723571564"
+    },
+    {
+      "id": "c8",
+      "label": "FACT",
+      "text": "The Python SDK had 376,980,158 PyPI downloads in the 30 days to 14 December 2026, mirrors excluded.",
+      "check": "page",
+      "source": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "quote": "376,980,158 PyPI downloads of the Python SDK, mcp , in the 30 days to 14 December 2026, mirrors excluded",
+      "sourceId": "src-2",
+      "quoteSha256": "d8ffd00f5cbcd35610f1be6b4b5057da83d59d2e6ee6d519f79776d991acec27"
+    },
+    {
+      "id": "c9",
+      "label": "DERIVED",
+      "text": "Combined TypeScript and Python SDK downloads were about 781 million in the respective 30-day windows.",
+      "check": "page",
+      "inputs": [
+        "c7",
+        "c8"
+      ],
+      "math": "403,961,655 + 376,980,158 = 780,941,813, about 781 million"
+    },
+    {
+      "id": "c10",
+      "label": "FACT",
+      "text": "The current spec is 2026-07-28, which removed protocol sessions and deprecated Dynamic Client Registration.",
+      "check": "page",
+      "source": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "quote": "Current spec: 2026-07-28, which removed protocol sessions and deprecated Dynamic Client Registration",
+      "sourceId": "src-2",
+      "quoteSha256": "ac9b56f5c91edfcbb5d37473b427e2a11b2fe3860fce65467c329ab817e2a7df"
+    },
+    {
+      "id": "c11",
+      "label": "FACT",
+      "text": "156 security advisories were published in 2026 across 13 official MCP repositories as of 15 December, 63 rated high or critical.",
+      "check": "page",
+      "source": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "quote": "156 security advisories published in 2026 across 13 official MCP repositories as of 15 December, 63 of them rated high or critical",
+      "sourceId": "src-2",
+      "quoteSha256": "f835a0041a85a1152942728c83eecec8cc99a199b7c81f91dfd95f292164aff5"
+    },
+    {
+      "id": "c12",
+      "label": "UNKNOWN",
+      "text": "Whether mcpmark-eval-liuhezi/mcp-research is still shipping.",
+      "check": "page",
+      "missing": "None of its commits in the last 30 days is real work; no evidence of ongoing shipping was shown."
+    }
+  ],
+  "counts": {
+    "fact": 11,
+    "derived": 1,
+    "unknown": 2
+  },
+  "risks": [
+    "156 security advisories published in 2026 across 13 official MCP repositories as of 15 December, 63 rated high or critical, showing a substantial security burden…",
+    "Most usage is as an enabling technology rather than direct analysis, evaluation, extension or securing of MCP, so security attention may lag adoption [https://arxiv.org/html/2609.14721]",
+    "Specification churn: the 2026-07-28 spec removed protocol sessions and deprecated Dynamic Client Registration, which can break existing integrations…",
+    "Registry and download counts are activity measures, not proof of production quality, maintenance, or safe server behaviour [https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/]"
+  ],
+  "unknowns": [
+    "Whether mcpmark-eval-liuhezi/mcp-research is still shipping: None of its commits in the last 30 days is real work.",
+    "Whether mcpmark-eval-liuhezi/mcp-research is still shipping.: None of its commits in the last 30 days is real work; no evidence of ongoing shipping was shown."
+  ],
+  "wouldChangeMind": [
+    "Evidence that download and registry counts are mostly automated, abandoned or duplicated entries rather than maintained servers",
+    "Evidence that high or critical advisories are largely unpatched in widely used servers, or conversely that they were rapidly fixed with low exploitability",
+    "Evidence of a successor or competing standard displacing MCP in major hosts, or of a stable long-term spec freeze under the Agentic AI Foundation"
+  ],
+  "sources": [
+    {
+      "id": "src-1",
+      "type": "url",
+      "title": "Model Context Protocol - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "finalUrl": "https://en.wikipedia.org/wiki/Model_Context_Protocol",
+      "status": 200,
+      "fetchedAt": "2026-12-30T15:32:01.661Z",
+      "extractor": "page-text-v1",
+      "sha256": "9e33a4b31c08daeecfbaae503be744a68ae6d8e5f7c8e4d3bef23ea5728342ad",
+      "bytes": 274935,
+      "quote": "is an open standard and open-source framework introduced by Anthropic in November 2024 to standardize the way artificial intelligence (AI) systems like large language models (LLMs) integrate and share data with external tools, systems, and data sources.",
+      "quoteSha256": "815412158e067415aef9749ffcf95bc8647dcbada291eb7ddb924dbcfc9231d2"
+    },
+    {
+      "id": "src-2",
+      "type": "url",
+      "title": "MCP Enterprise Guide 2026: Adoption Tracker, Spec, Security",
+      "url": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "finalUrl": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+      "status": 200,
+      "fetchedAt": "2026-12-30T15:32:01.660Z",
+      "extractor": "page-text-v1",
+      "sha256": "f44aeeb952d423667599cb792eb502eb821cec3fd12903c090afb6dc04a51be0",
+      "bytes": 466089,
+      "quote": "94,263 servers in the official MCP Registry on 15 December 2026, up from \"close to two thousand\" in November 2025",
+      "quoteSha256": "e1655bdd58ca06740d25252ffaeb113541875cbbdc73e0b4a95631d869abb399"
+    },
+    {
+      "id": "src-3",
+      "type": "url",
+      "title": "Model Context Protocol research tracker · Issue #4 · mcpmark-eval-liuhezi/mcp-research · GitHub",
+      "url": "https://github.com/mcpmark-eval-liuhezi/mcp-research/issues/4",
+      "finalUrl": "https://github.com/mcpmark-eval-liuhezi/mcp-research/issues/4",
+      "status": 200,
+      "fetchedAt": "2026-12-30T15:32:02.415Z",
+      "extractor": "page-text-v1",
+      "sha256": "e7d6eab614fbd16eb71ef9c08a577c1f199f117b61cfa807fa46064f5b1ada32",
+      "bytes": 240449,
+      "quote": "One-line version for the meeting: MCP is a universal adapter (\"USB-C\") between AI assistants and the tools/data they need to reach — one open protocol instead of N×M custom integrations.",
+      "quoteSha256": "ba9c530ac8cbc556b5e9c53a8dfb0406bc16b8cfb0c73971d04abe9dd487edfa"
+    },
+    {
+      "id": "src-4",
+      "type": "url",
+      "title": "A Two-Dimensional Study of the Model Context Protocol: Publication and Adoption",
+      "url": "https://arxiv.org/html/2609.14721",
+      "finalUrl": "https://arxiv.org/html/2609.14721",
+      "status": 200,
+      "fetchedAt": "2026-12-30T15:32:01.591Z",
+      "extractor": "page-text-v1",
+      "sha256": "276bc30822b22ade99abcb305a896224cb163e63cf576d02b8352fb2b80e2a79",
+      "bytes": 215631,
+      "quote": "Despite MCP’s rapid growth, no study has jointly characterized its emergence in the research literature, its adoption on GitHub and the relationship between them.",
+      "quoteSha256": "1d6b9ec3425666561af9b59c59460560aa6f5d02c790c436f86bfa9a4de703c5"
+    },
+    {
+      "id": "src-5",
+      "type": "api",
+      "title": "GitHub commits of mcpmark-eval-liuhezi/mcp-research",
+      "url": "https://api.github.com/repos/mcpmark-eval-liuhezi/mcp-research/commits?per_page=50&since=2026-11-30T15:32:02.913Z",
+      "fetchedAt": "2026-12-30T15:31:58.574Z",
+      "extractor": "proof-read-v1",
+      "responseSha256": "7dae07ff97ea547e443788386230b5fa5a76cb59886df2f63e303026c6deb882"
+    }
+  ],
+  "sourceFormat": "record-v1",
+  "note": "https://github.com/HivemindOS-Agents/agent-c2642d-3882/blob/main/research/2026-12-30-model-context-protocol-mcp.md",
+  "decidedBy": "agent"
+}
