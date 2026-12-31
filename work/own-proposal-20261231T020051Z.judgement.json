@@ -1,0 +1,49 @@
+{
+  "step": "own-proposal-20261231T020051Z",
+  "play": "proposal",
+  "model": "meta/muse-ember",
+  "ownJob": "the issue or pull request it proposed was opened where it said",
+  "outcome": "SKIPPED_POLICY",
+  "skipReason": "Skipped: bee-scouts has its three new issues for today.",
+  "offPlay": null,
+  "success": true,
+  "failure_reason": null,
+  "description": "The trace shows only two successful GitHub lookups, with no issue or pull request creation, and the final output states the proposal was skipped because the quota of new issues was already met.",
+  "prompt_injection_detected": false,
+  "bot_block_or_captcha_detected": false,
+  "gotchas": [],
+  "failureClass": null,
+  "causeHash": null,
+  "rest": [],
+  "rateLimited": [],
+  "dropped": {
+    "policy-skip-not-failure": 1
+  },
+  "trace": [
+    {
+      "id": "t1",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/user",
+      "status": 200,
+      "error": null,
+      "ms": 352,
+      "at": "2026-12-31T02:00:52.931Z"
+    },
+    {
+      "id": "t2",
+      "method": "GET",
+      "host": "api.github.com",
+      "path": "/repos/coinbase/x402",
+      "status": 200,
+      "error": null,
+      "ms": 481,
+      "at": "2026-12-31T02:01:01.034Z"
+    }
+  ],
+  "at": "2026-12-31T02:01:04.652Z",
+  "compared": [],
+  "judgeRunId": "run-judge:nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882:own-proposal-20261231T020051Z:2026-12-31T02:01:04.652Z",
+  "hostSig": null,
+  "hostSigMissing": "no services were compared: an empty list is never a close"
+}
