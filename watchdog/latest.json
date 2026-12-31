@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
-  "at": "2026-12-30T05:39:16.069Z",
+  "at": "2026-12-31T00:02:04.003Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -73,5 +73,5 @@
   "notSeenAgain": [],
   "said": "2 found",
   "requests": 9,
-  "elapsedMs": 1700
+  "elapsedMs": 1862
 }
