@@ -2,7 +2,7 @@
   "v": 1,
   "kind": "watchdog",
   "agent": "nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882",
-  "at": "2027-01-01T00:00:43.564Z",
+  "at": "2027-01-02T02:02:49.646Z",
   "version": "watchdog-v1",
   "mode": "dispatch",
   "linksUnchecked": [],
@@ -56,37 +56,23 @@
         "https://github.com/HivemindOS-Agents/agent-c2642d-3882"
       ],
       "firstSeen": "2026-12-30T05:39:16.069Z"
-    },
+    }
+  ],
+  "notSeenAgain": [
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882-D28-2026-12-30",
       "check": "D28",
-      "name": "steering_read_unverified",
-      "severity": "report",
       "subject": "logs/memory-reads/2026-12-30.jsonl",
-      "detail": "It planned steps on 2026-12-30 with a playbook, and no read verdict for that day is in logs/memory-reads/.",
-      "evidence": [
-        "step 2026-12-30T07:43Z",
-        "step 2026-12-30T11:49Z",
-        "step 2026-12-30T15:31Z",
-        "step 2026-12-30T19:38Z"
-      ],
       "firstSeen": "2027-01-01T00:00:43.564Z"
     },
     {
       "id": "wd-nft-c2642df51eb440bc2dbe55d3f3d5a0e5ed4eff60-3882-D19-stale",
       "check": "D19",
-      "name": "scout_stale",
-      "severity": "report",
       "subject": "OPPORTUNITIES.md",
-      "detail": "Its OPPORTUNITIES.md says it was never scouted (cadence: every 72 hours).",
-      "evidence": [
-        "https://github.com/HivemindOS-Agents/agent-c2642d-3882/blob/main/OPPORTUNITIES.md"
-      ],
       "firstSeen": "2026-12-30T05:39:16.069Z"
     }
   ],
-  "notSeenAgain": [],
-  "said": "3 found",
+  "said": "1 found",
   "requests": 10,
-  "elapsedMs": 2481
+  "elapsedMs": 2854
 }
